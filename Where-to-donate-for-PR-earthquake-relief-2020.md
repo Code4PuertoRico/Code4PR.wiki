@@ -1,8 +1,8 @@
 This is an initial list of verified entities that are helping with the relief efforts in Puerto Rico after the earthquakes that have rocked the island since December 28, 2019
 
 - Abrazo de Amor para el Sur
-    - They are only taking physical goods.
-
+    - They apparently are only taking physical goods.
+    ![flyer](imgs/abrazo-de-amor-por-el-sur.jpg)
 - [Hispanics in Philanthropy](https://hipgive.org/project/support-puerto-rico/)
 - [Video of Yauco mayor asking for help](https://video-iad3-1.xx.fbcdn.net/v/t42.26565-2/10000000_2291749221128793_5641940298196212386_n.mp4?_nc_cat=103&efg=eyJ2ZW5jb2RlX3RhZyI6Im9lcF9zZCJ9&_nc_ohc=VWId7RbuTZAAQklnK6terkkaA7jp4rNZf3esLwAxq_8mgh7fcjlIEZElg&_nc_ht=video-iad3-1.xx&oh=3c767611140b72aca35eff8ec0a065f3&oe=5E18B928)
     - Mayor phone number 787-674-4645
