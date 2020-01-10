@@ -4,6 +4,8 @@ This is not meant to be an official "where to donate" list. It's meant to be a c
 
 As with everything you do online, please make sure that you trust the institutions that you are donating too.
 
+If you have more information on where people can volunteer or donate to please post a message on our [Facebook page](https://www.facebook.com/code4puertorico) or [create an issue here](https://github.com/Code4PuertoRico/Code4PR/issues/new).
+
 ## Resources from official media outlets
 
 - [Guia para Ayudar a las Victimas de los Terremotos en Puerto Rico - El Nuevo Día](https://www.elnuevodia.com/noticias/locales/nota/guiaparaayudaralasvictimasdelosterremotosenpuertorico-2539895/?fbclid=IwAR29iEqpf63b2ku60V5oC9MFSclXA1CQHj6Yk4BPAlZ1uvsU8-XrHHJi2PA)
