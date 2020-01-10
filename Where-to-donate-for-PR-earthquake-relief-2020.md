@@ -11,6 +11,12 @@ If you have more information on where people can volunteer or donate to please p
 - [Guia para Ayudar a las Victimas de los Terremotos en Puerto Rico - El Nuevo Día](https://www.elnuevodia.com/noticias/locales/nota/guiaparaayudaralasvictimasdelosterremotosenpuertorico-2539895/?fbclid=IwAR29iEqpf63b2ku60V5oC9MFSclXA1CQHj6Yk4BPAlZ1uvsU8-XrHHJi2PA)
   - Published Thursday, January 9, 2020 - 9:05 PM
 
+## NGOs
+
+- [World Central Kitchen](https://donate.wck.org/give/236738/#!/donation/checkout)
+    - Heroes to all Puerto Ricans.
+    - They are currently working in the island with a prep center in Ponce, PR.
+
 ## List from Facebook sources
 
 This is an initial list of verified entities that are helping with the relief efforts in Puerto Rico after the earthquakes that have rocked the island since December 28, 2019. 
@@ -31,3 +37,4 @@ This list comes from Facebook sources and should be vetted.
   - Land and heart project fosters Fair Food Restoration in PR based on support, solidarity, permaculture, and cooperation. Currently there is a team of volunteers helping farmers in the mountains of PR. In addition, another team of volunteers (with the help of April Leaf who is one of the charity's creators) are making daily trips between the metro area and southern towns affected by the earthquakes delivering food, filters, cooking supplies, batteries and as many essentials as possible. This charity and its volunteers serving earthquake victims have extensive experience in disaster relief. This non profit filed its 501c3 and Puerto Rico 1101.01 on December 30, 2019. I am also a board member of Land Heart Project. You can learn more at https://www.landheartproject.org/, and donate via Paypal at landheartproject@gmail.com
 - [Together Puerto Rico](https://www.facebook.com/togetherpuertorico/?__tn__=K-R&eid=ARBeMt7U9VZLbNuLtJe07YAoIijU6iD-PrMzm8coDvYzUt1F6zjR4GNmBLW4qcKyiHGBWFQAqxnCtUqU&fref=mentions&__xts__%5B0%5D=68.ARAMxHmty3Ngh6t_iv_1RjiGoT09xdKbLUHUgvZz32uQ0crAQ7hm9-miToGkqiEHsxLGIXdyie9UkWKMw7v0dWtqVi6otZLjc0elESRRNF7LaLdaciPviAJsNcRzpEwNRL_W2nuguuBWGZK0_MxCudYoWcSFxKdhp_7Jq4lXihC-1Z0wETTpoUi4gSsV4T_O5iZBXzfY61r_PQ)
   - They procure humanitarian aid, especially water filters and solar lights, and distribute it to areas of need. They have already made a trip to the south of the island to deliver aid, and are currently fundraising to get more water filters and solar lights. In a nutshell, it is a very similar mission to Water for Puerto Rico's work. This non profit is a registered 501c3. You can learn more about Together Puerto Rico via their Facebook page and donate through Paypal via their webpage at http://www.togetherpuertorico.com/
+- [Humanistas Seculares de Puerto Rico](http://www.humanistaspr.org/donaciones/?fbclid=IwAR30LgRWAl-b7Ull_xmSpcFeP93MX0YmwH-4uv7UIo6s8xnTW0NvXAQs6PE)
