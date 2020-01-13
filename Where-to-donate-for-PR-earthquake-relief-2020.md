@@ -6,6 +6,11 @@ As with everything you do online, please make sure that you trust the institutio
 
 If you have more information on where people can volunteer or donate to please post a message on our [Facebook page](https://www.facebook.com/code4puertorico) or [create an issue here](https://github.com/Code4PuertoRico/Code4PR/issues/new).
 
+## Community Efforts
+
+- [PR Needs Cash](https://github.com/miguelrios/prneeds.cash)
+  - Website built by [Miguel Rios](https://github.com/miguelrios) to help people donate to organizations working with the relief efforts on the ground.
+
 ## Resources from official media outlets
 
 - [Guia para Ayudar a las Victimas de los Terremotos en Puerto Rico - El Nuevo Día](https://www.elnuevodia.com/noticias/locales/nota/guiaparaayudaralasvictimasdelosterremotosenpuertorico-2539895/?fbclid=IwAR29iEqpf63b2ku60V5oC9MFSclXA1CQHj6Yk4BPAlZ1uvsU8-XrHHJi2PA)
